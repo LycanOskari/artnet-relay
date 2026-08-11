@@ -1,0 +1,13 @@
+{
+  "name": "artnet-gun-relay",
+  "version": "1.0.0",
+  "description": "Relay GUN.js propio para ARTP2P — reemplaza a los peers públicos caídos",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "gun": "0.2020.1241"
+  }
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=ArtNet P2P - relay GUN.js
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/artnet-relay
+ExecStart=/usr/bin/node index.js
+Restart=always
+RestartSec=5
+Environment=PORT=8765
+User=ubuntu
+
+[Install]
+WantedBy=multi-user.target
